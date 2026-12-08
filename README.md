@@ -5,7 +5,7 @@
 
 - 💬 Ask me about **Mern stack**
 
-- 📫 How to reach me **Abdulbasith174xyz@gmail.com**
+- 📫 How to reach me **abdulbasith.official7@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
